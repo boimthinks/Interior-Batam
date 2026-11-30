@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/renovasi-carport-kanopi-rumah-subsidi-batam_poco.webp
 pillar: rumah-subsidi
 author: Muhammad Zazuli
-pubDate: 2026-11-28
-updatedDate: 2026-11-28
-draft: true
+pubDate: 2026-11-30
+updatedDate: 2026-11-30
+draft: false
 ---
 
 Hampir semua rumah subsidi di Batam punya sisa lahan di depan yang tidak direncanakan untuk apa pun. Tanahnya masih lapisan asli, bukan cor beton. Begitu musim hujan, bagian itu jadi kubangan, dan mobil yang diparkir malam akan dipenuhi cipratan lumpur sampai ke atap.
