@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/jasa-pasang-wall-panel-wpc-ruang-tamu-batam_poco.webp
 pillar: ruang-tamu
 author: Muhammad Zazuli
-pubDate: 2026-11-29
-updatedDate: 2026-11-29
-draft: true
+pubDate: 2026-12-01
+updatedDate: 2026-12-01
+draft: false
 ---
 
 Dinding ruang tamu di banyak rumah Batam punya riwayat yang sama. Catnya bagus saat baru, lalu dalam dua sampai tiga tahun muncul bercak di sudut dekat lantai. Bercaknya kuning kecokelatan, lambat laun mengelupas, dan di belakangnya ada plester yang terasa dingin saat disentuh.
