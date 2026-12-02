@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/kontraktor-interior-kafe-coffee-shop-ruko-batam_poco.webp
 pillar: interior-kantor
 author: Muhammad Zazuli
-pubDate: 2026-11-30
-updatedDate: 2026-11-30
-draft: true
+pubDate: 2026-12-02
+updatedDate: 2026-12-02
+draft: false
 ---
 
 Membuka kafe di ruko Batam terdengar sederhana. Sewa tempat, beli mesin espresso, pasang meja dan kursi, lalu buka. Kenyataannya, banyak kafe ruko di Nagoya dan Batam Center tutup dalam satu tahun, dan penyebabnya jarang soal rasa kopi.
