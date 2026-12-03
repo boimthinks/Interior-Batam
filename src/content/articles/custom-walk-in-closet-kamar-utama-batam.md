@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/custom-walk-in-closet-kamar-utama-batam_poco.webp
 pillar: kamar-tidur
 author: Muhammad Zazuli
-pubDate: 2026-12-01
-updatedDate: 2026-12-01
-draft: true
+pubDate: 2026-12-04
+updatedDate: 2026-12-04
+draft: false
 ---
 
 Ada satu keluhan yang berulang setiap kali kami membongkar lemari lama di Batam. Pakaiannya bersih, tetapi baunya apek begitu pintu dibuka. Pemilik biasanya menyimpulkan lemarinya kurang besar, lalu memesan lemari yang lebih besar. Bau itu tetap datang.

@@ -13,6 +13,17 @@ Format kolom mengikuti pembaca `status.py --antrean`.
 | 6 | Kontraktor Interior Kafe dan Coffee Shop Ruko di Batam | interior-kantor | kontraktor-interior-kafe-coffee-shop-ruko-batam.md | selesai |
 | 7 | Custom Walk in Closet Kamar Utama Tahan Lembap di Batam | kamar-tidur | custom-walk-in-closet-kamar-utama-batam.md | selesai |
 
+## Batch Draft Lanjutan (6 Artikel)
+
+| # | Judul | Pilar | File.md | Status |
+|---|---|---|---|---|
+| 8 | Jasa Kitchen Set Ergonomis Sesuai Postur Pemakai di Batam | kitchen-set | jasa-kitchen-set-ergonomis-postur-pemakai-batam.md | draft |
+| 9 | Plafon PVC Anti Lembap untuk Dapur dan Kamar Mandi Batam | rumah-subsidi | plafon-pvc-anti-lembap-dapur-kamar-mandi-batam.md | draft |
+| 10 | Kusen dan Daun Pintu Rumah Subsidi Anti Melengkung Batam | rumah-subsidi | kusen-daun-pintu-rumah-subsidi-anti-melengkung-batam.md | draft |
+| 11 | Dapur Mini Apartemen Sewa dengan Kompor Tanam di Batam | apartemen | dapur-mini-apartemen-sewa-kompor-tanam-batam.md | draft |
+| 12 | Pencahayaan Berlapis Ruang Tamu yang Nyaman di Batam | ruang-tamu | pencahayaan-berlapis-ruang-tamu-batam.md | draft |
+| 13 | Meja Meeting Lipat untuk Ruang Rapat Sempit Kantor Batam | interior-kantor | meja-meeting-lipat-ruang-rapat-sempit-kantor-batam.md | draft |
+
 ## Catatan Eksekusi
 
 - Satu artikel per giliran, sesuai aturan Fase A di `AGENTS.md` induk.
