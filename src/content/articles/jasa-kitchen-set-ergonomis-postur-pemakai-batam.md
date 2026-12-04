@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/jasa-kitchen-set-ergonomis-postur-pemakai-batam.webp
 pillar: kitchen-set
 author: Muhammad Zazuli
-pubDate: 2026-12-11
-updatedDate: 2026-12-11
-draft: true
+pubDate: 2026-12-05
+updatedDate: 2026-12-05
+draft: false
 ---
 
 Dapur yang terlihat rapi di foto belum tentu nyaman dipakai memasak setiap hari. Banyak pemilik rumah di Batam mengeluh pegal di punggung setelah satu jam memasak, padahal kitchen set-nya masih baru dan bahannya bagus. Penyebabnya sering bukan kualitas kabinet, melainkan tinggi meja dan jarak rak yang mengikuti ukuran standar pabrik, bukan postur orang yang memakainya.
