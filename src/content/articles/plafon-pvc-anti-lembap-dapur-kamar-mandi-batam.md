@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/plafon-pvc-anti-lembap-dapur-kamar-mandi-batam.webp
 pillar: rumah-subsidi
 author: Muhammad Zazuli
-pubDate: 2026-12-12
-updatedDate: 2026-12-12
-draft: true
+pubDate: 2026-12-06
+updatedDate: 2026-12-06
+draft: false
 ---
 
 Plafon dapur dan kamar mandi di banyak rumah Batam punya nasib yang mirip. Catnya menggelembung di dekat pipa, sudutnya menghitam karena jamur, dan di beberapa titik plasteran mulai rontok. Pemilik rumah biasanya menambal dan mengecat ulang, lalu masalah yang sama muncul kembali setahun kemudian.
