@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/dapur-mini-apartemen-sewa-kompor-tanam-batam.webp
 pillar: apartemen
 author: Muhammad Zazuli
-pubDate: 2026-12-13
-updatedDate: 2026-12-13
-draft: true
+pubDate: 2026-12-07
+updatedDate: 2026-12-07
+draft: false
 ---
 
 Pemilik unit studio atau satu kamar di apartemen Batam sering menghadapi satu tantangan yang sama: pantry bawaan developer terlalu kecil, tidak punya kompor tanam, dan kabinetnya cepat menggelembung kalau dipakai penyewa harian. Akibatnya unit terlihat seadanya di foto iklan dan harga sewa tidak bisa naik.
