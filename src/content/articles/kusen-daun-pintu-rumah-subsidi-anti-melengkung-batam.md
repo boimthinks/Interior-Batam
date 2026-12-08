@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/kusen-daun-pintu-rumah-subsidi-anti-melengkung-batam.webp
 pillar: rumah-subsidi
 author: Muhammad Zazuli
-pubDate: 2026-12-14
-updatedDate: 2026-12-14
-draft: true
+pubDate: 2026-12-08
+updatedDate: 2026-12-08
+draft: false
 ---
 
 Pintu rumah subsidi di Batam sering punya keluhan yang sama setelah dua sampai tiga tahun dihuni. Daun pintu sulit ditutup, bagian bawahnya mengembang, dan kusen mulai keropos di dekat lantai. Pemilik rumah biasanya mengganjal pintu dengan kertas atau memotong bagian bawah daun pintu agar muat.
