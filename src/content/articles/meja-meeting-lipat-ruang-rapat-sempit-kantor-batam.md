@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/meja-meeting-lipat-ruang-rapat-sempit-kantor-batam.webp
 pillar: interior-kantor
 author: Muhammad Zazuli
-pubDate: 2026-12-16
-updatedDate: 2026-12-16
-draft: true
+pubDate: 2026-12-09
+updatedDate: 2026-12-09
+draft: false
 ---
 
 Ruko kantor di Batam sering punya satu ruangan yang harus berfungsi ganda: ruang rapat pada pagi hari, ruang pelatihan siang hari, dan ruang istirahat sore hari. Meja meeting permanen berukuran besar membuat ruangan hanya bisa dipakai untuk satu fungsi. Meja lipat menjadi solusi, asalkan rangkanya benar.

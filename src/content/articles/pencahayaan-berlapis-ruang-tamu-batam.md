@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/pencahayaan-berlapis-ruang-tamu-batam.webp
 pillar: ruang-tamu
 author: Muhammad Zazuli
-pubDate: 2026-12-15
-updatedDate: 2026-12-15
-draft: true
+pubDate: 2026-12-09
+updatedDate: 2026-12-09
+draft: false
 ---
 
 Ruang tamu yang terang belum tentu nyaman. Banyak rumah di Batam memakai satu lampu utama di tengah plafon berdaya besar, lalu mengeluh ruangan terasa seperti kantor. Wajah tamu terlihat pucat, sudut ruangan gelap, dan sofa tampak kusam meski masih baru.

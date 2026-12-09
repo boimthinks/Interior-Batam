@@ -24,6 +24,14 @@ Format kolom mengikuti pembaca `status.py --antrean`.
 | 12 | Pencahayaan Berlapis Ruang Tamu yang Nyaman di Batam | ruang-tamu | pencahayaan-berlapis-ruang-tamu-batam.md | draft |
 | 13 | Meja Meeting Lipat untuk Ruang Rapat Sempit Kantor Batam | interior-kantor | meja-meeting-lipat-ruang-rapat-sempit-kantor-batam.md | draft |
 
+## Batch Draft Tambahan (3 Artikel)
+
+| # | Judul | Pilar | File.md | Status |
+|---|---|---|---|---|
+| 14 | Izin Fitting Out Apartemen Batam untuk Renovasi Interior | apartemen | izin-fitting-out-apartemen-batam.md | draft |
+| 15 | Jasa Renovasi Kamar Mandi Rumah Subsidi Batam Anti Rembes | rumah-subsidi | renovasi-kamar-mandi-rumah-subsidi-batam.md | draft |
+| 16 | Jasa Pasang Exhaust Hood dan Gas Tanam Dapur di Batam | kitchen-set | exhaust-hood-gas-tanam-dapur-batam.md | draft |
+
 ## Catatan Eksekusi
 
 - Satu artikel per giliran, sesuai aturan Fase A di `AGENTS.md` induk.
@@ -40,3 +48,9 @@ Format kolom mengikuti pembaca `status.py --antrean`.
 - [x] Hari 5 - Jasa Pasang Wall Panel WPC Ruang Tamu Anti Lembap Batam
 - [x] Hari 6 - Kontraktor Interior Kafe dan Coffee Shop Ruko di Batam
 - [x] Hari 7 - Custom Walk in Closet Kamar Utama Tahan Lembap di Batam
+
+## Status Penulisan Batch Lanjutan
+
+- [x] Izin Fitting Out Apartemen Batam untuk Renovasi Interior
+- [x] Jasa Renovasi Kamar Mandi Rumah Subsidi Batam Anti Rembes
+- [x] Jasa Pasang Exhaust Hood dan Gas Tanam Dapur di Batam
