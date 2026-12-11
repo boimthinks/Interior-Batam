@@ -75,7 +75,7 @@ Transparansi anggaran menjadi komitmen utama kami dalam setiap pengerjaan proyek
 | Instalasi Talang dan Pipa Drainase | Talang air tertutup, pipa PVC tebal terintegrasi ke parit saluran utama kavling | Rp 750.000 sampai Rp 1.200.000 |
 | Total Estimasi Paket Terima Beres | Material berstandar SNI, ongkos tukang lokal Batam, pembersihan puing proyek | Rp 9.850.000 sampai Rp 13.700.000 |
 
-Estimasi biaya di atas dapat disesuaikan dengan luas lahan fisik serta preferensi material yang Anda inginkan. Seluruh biaya dirinci secara transparan di dalam Rencana Anggaran Biaya tertulis tanpa ada biaya tersembunyi di tengah proses pekerjaan. Jika Anda juga berencana merapikan area belakang hunian, simak ulasan lengkap kami mengenai [jasa renovasi dapur belakang rumah subsidi Batam](/artikel/renovasi-dapur-belakang-rumah-subsidi-batam/).
+Estimasi biaya di atas dapat disesuaikan dengan luas lahan fisik serta preferensi material yang Anda inginkan. Seluruh biaya dirinci secara transparan di dalam Rencana Anggaran Biaya tertulis tanpa ada biaya tersembunyi di tengah proses pekerjaan. Jika Anda juga berencana merapikan area belakang hunian, simak ulasan lengkap kami mengenai [jasa renovasi dapur belakang rumah subsidi Batam](/blog/renovasi-dapur-belakang-rumah-subsidi-batam/).
 
 ![Hasil Akhir Renovasi Fasad dan Kanopi Teras Rumah Subsidi Batam Kokoh](/images/blog/jasa-renovasi-fasad-teras-rumah-subsidi-batam-sesudah_poco.webp)
 
