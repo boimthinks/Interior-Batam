@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/izin-fitting-out-apartemen-batam.webp
 pillar: apartemen
 author: Muhammad Zazuli
-pubDate: 2026-12-17
-updatedDate: 2026-12-17
-draft: true
+pubDate: 2026-12-11
+updatedDate: 2026-12-11
+draft: false
 ---
 
 Tukang baru membawa satu lembar multipleks ke lobi, security sudah meminta surat izin kerja. Pemilik unit yang belum pernah merenovasi apartemen biasanya kaget pada hari pertama. Di Batam, pekerjaan interior di hunian vertikal tidak dimulai dari gambar desain, melainkan dari meja building management.
