@@ -54,3 +54,12 @@ Format kolom mengikuti pembaca `status.py --antrean`.
 - [x] Izin Fitting Out Apartemen Batam untuk Renovasi Interior
 - [x] Jasa Renovasi Kamar Mandi Rumah Subsidi Batam Anti Rembes
 - [x] Jasa Pasang Exhaust Hood dan Gas Tanam Dapur di Batam
+
+## Batch Draft Desember 2026 (4 Artikel)
+
+| # | Judul | Pilar | File.md | Tanggal |
+|---|---|---|---|---|
+| 17 | Penataan Beban Listrik dan Titik AC Ruang Kerja Ruko Batam | interior-kantor | penataan-beban-listrik-titik-ac-ruang-kerja-ruko-batam.md | 2026-12-20 |
+| 18 | Isi Kontrak Kerja Kontraktor Interior Komersial di Batam | interior-kantor | isi-kontrak-kerja-kontraktor-interior-komersial-batam.md | 2026-12-21 |
+| 19 | Standar Inspeksi Kerataan Furnitur Custom di Batam | kitchen-set | standar-inspeksi-kerataan-furnitur-custom-batam.md | 2026-12-22 |
+| 20 | Granit Nero Black vs Solid Surface untuk Top Table Batam | kitchen-set | granit-nero-black-vs-solid-surface-top-table-batam.md | 2026-12-23 |

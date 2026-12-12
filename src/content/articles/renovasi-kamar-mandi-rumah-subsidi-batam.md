@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/renovasi-kamar-mandi-rumah-subsidi-batam.webp
 pillar: rumah-subsidi
 author: Muhammad Zazuli
-pubDate: 2026-12-18
-updatedDate: 2026-12-18
-draft: true
+pubDate: 2026-12-12
+updatedDate: 2026-12-12
+draft: false
 ---
 
 Kamar mandi rumah subsidi di Batam rata-rata berukuran sekitar satu setengah kali satu setengah meter. Cukup untuk mandi, tetapi sempit untuk bergerak. Setelah setahun dipakai, masalah mulai muncul: air menggenang di sudut lantai, cat dinding menggelembung, dan tetangga mengetuk pintu karena dinding bersama terasa lembap.
