@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/headboard-nakas-custom-kamar-tidur-batam.webp
 pillar: kamar-tidur
 author: Muhammad Zazuli
-pubDate: 2026-12-13
-updatedDate: 2026-12-13
-draft: true
+pubDate: 2026-12-14
+updatedDate: 2026-12-14
+draft: false
 ---
 
 Bantal yang selalu terasa dingin dan sedikit lembap saat dipakai tidur sering dianggap masalah kasur. Pemilik kamar di Batam lalu mengganti kasur, menambah pelindung anti air, bahkan memasang dehumidifier kecil di sudut kamar. Bantal tetap lembap, dan bau apek kembali dalam beberapa pekan.
