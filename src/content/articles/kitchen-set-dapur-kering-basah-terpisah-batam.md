@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/kitchen-set-dapur-kering-basah-terpisah-batam.webp
 pillar: kitchen-set
 author: Muhammad Zazuli
-pubDate: 2026-12-14
-updatedDate: 2026-12-14
-draft: true
+pubDate: 2026-12-16
+updatedDate: 2026-12-16
+draft: false
 ---
 
 Gorden di ruang tamu berbau gulai dua hari setelah memasak. Sofa terasa lengket, dan baju yang dijemur di belakang ikut beraroma. Pemilik rumah di Batam biasanya langsung menyalahkan exhaust hood yang kurang besar, lalu membeli unit dengan daya hisap lebih tinggi. Bau tetap ada, karena masalahnya bukan pada kekuatan hisapan, melainkan pada satu dapur yang dipaksa menampung semua pekerjaan sekaligus.
