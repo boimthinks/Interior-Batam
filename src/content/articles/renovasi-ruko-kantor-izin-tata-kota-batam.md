@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/renovasi-ruko-kantor-izin-tata-kota-batam.webp
 pillar: interior-kantor
 author: Muhammad Zazuli
-pubDate: 2026-12-15
-updatedDate: 2026-12-15
-draft: true
+pubDate: 2026-12-17
+updatedDate: 2026-12-17
+draft: false
 ---
 
 Perkakas sudah dibongkar dari mobil, papan nama baru sudah dicetak, dan tim tukang sudah siap masuk. Lalu pengelola kawasan datang dan meminta gambar kerja yang disetujui. Pekerjaan berhenti di hari pertama, sewa ruko tetap berjalan, dan biaya menunggu mulai menumpuk.
