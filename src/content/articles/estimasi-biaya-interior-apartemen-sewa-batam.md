@@ -160,5 +160,5 @@ Merencanakan interior apartemen sewa yang estetis, tahan banting, dan ramah angg
 Kunjungi workshop fabrikasi kami di Komplek Ruko Valley Park, Blok A No. 01, Belian, Batam Center, atau hubungi kontak resmi kami untuk konsultasi denah dan survei lokasi gratis:
 
 - **WhatsApp:** [+62 813-7370-3639](https://wa.me/6281373703639?text=Halo%20Interior%20Batam,%20saya%20ingin%20konsultasi%20desain%20dan%20estimasi%20biaya%20interior%20apartemen%20sewa%20di%20Batam)
-- **Email:** kontak@interiorbatam.web.id
+- **Email:** halo@interiorbatam.web.id
 - **Layanan:** [Jasa Desain dan Renovasi Interior Apartemen Batam](/layanan/interior-apartemen-batam/)
