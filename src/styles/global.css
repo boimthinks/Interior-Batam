@@ -517,6 +517,16 @@ a:hover { color: var(--c-primary-d); }
 .article-main-content {
   min-width: 0;
 }
+/* Gambar di dalam konten artikel tidak membawa atribut width/height.
+   aspect-ratio menahan ruang sebelum gambar termuat supaya tata letak
+   tidak bergeser (CLS) dan agen menemukan posisi elemen secara stabil. */
+.article-main-content img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+}
 .article-category-badge {
   display: inline-flex;
   align-items: center;

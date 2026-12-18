@@ -29,35 +29,41 @@ const RATES = {
   </section>
 
   <section class="container sections">
-    <form id="calc" class="calc">
+    <form
+      id="calc"
+      class="calc"
+      toolname="hitungEstimasiBiayaInterior"
+      tooldescription="Hitung estimasi kasar biaya interior rumah di Batam dari panjang kitchen set, wardrobe, backdrop TV, partisi, dan plafon drop. Hasil berupa angka rupiah sebelum material finishing premium."
+    >
       <div class="calc-row">
         <label>Kitchen Set Aluminium (meter lari)
-          <input type="number" id="ksAlu" min="0" value="3" />
+          <input type="number" id="ksAlu" name="ksAlu" min="0" value="3" toolparamdescription="Panjang kitchen set aluminium dalam meter lari." />
         </label>
         <label>Kitchen Set Multipleks HPL (meter lari)
-          <input type="number" id="ksMul" min="0" value="0" />
+          <input type="number" id="ksMul" name="ksMul" min="0" value="0" toolparamdescription="Panjang kitchen set multipleks HPL dalam meter lari." />
         </label>
       </div>
       <div class="calc-row">
         <label>Wardrobe / Lemari (meter lari)
-          <input type="number" id="ward" min="0" value="2" />
+          <input type="number" id="ward" name="ward" min="0" value="2" toolparamdescription="Panjang wardrobe atau lemari dalam meter lari." />
         </label>
         <label>Backdrop TV (meter)
-          <input type="number" id="bd" min="0" value="3" />
+          <input type="number" id="bd" name="bd" min="0" value="3" toolparamdescription="Panjang backdrop TV dalam meter." />
         </label>
       </div>
       <div class="calc-row">
         <label>Partisi Ruangan (meter)
-          <input type="number" id="part" min="0" value="0" />
+          <input type="number" id="part" name="part" min="0" value="0" toolparamdescription="Panjang partisi ruangan dalam meter." />
         </label>
         <label>Plafon Drop (m²)
-          <input type="number" id="plaf" min="0" value="12" />
+          <input type="number" id="plaf" name="plaf" min="0" value="12" toolparamdescription="Luas plafon drop dalam meter persegi." />
         </label>
       </div>
       <div class="calc-result">
         <h3>Estimasi: <span id="total">Rp 0</span></h3>
         <p class="muted">Belum termasuk material finishing premium & aksesoris merek (Hafele/Blum/Taco).</p>
       </div>
+      <button type="submit" class="calc-submit">Hitung Ulang</button>
     </form>
     <p><WhatsAppCTA message="Halo, saya sudah simulasi estimasi di web, boleh minta RAB pasti?" label="Minta RAB Pasti via WhatsApp" /></p>
   </section>
@@ -76,8 +82,26 @@ const RATES = {
       v('plaf') * RATES.plafonDrop;
     document.getElementById('total').textContent = fmt(total);
   }
-  document.getElementById('calc').addEventListener('input', hitung);
+  const formCalc = document.getElementById('calc');
+  formCalc.addEventListener('input', hitung);
   hitung();
+
+  // WebMCP: kalkulator ini bisa dipanggil agen. Nilai dihitung dari field
+  // yang sudah terisi, lalu hasilnya dikembalikan sebagai data terstruktur.
+  formCalc.addEventListener('submit', function (event) {
+    event.preventDefault();
+    hitung();
+    const hasil = document.getElementById('total').textContent;
+    if (event.agentInvoked && typeof event.respondWith === 'function') {
+      event.respondWith(
+        Promise.resolve({
+          status: 'ok',
+          estimasi: hasil,
+          catatan: 'Estimasi kasar sebelum material finishing premium dan aksesoris merek.',
+        })
+      );
+    }
+  });
 </script>
 
 <style>

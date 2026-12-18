@@ -92,6 +92,7 @@ const faqs = [
     isPartOf: { '@id': `${SITE.domain}/#website` },
     mainEntity: {
       '@type': 'HomeAndConstructionBusiness',
+      '@id': `${SITE.domain}/#localbusiness`,
       name: SITE.name,
       telephone: SITE.phone,
       email: SITE.email,
@@ -149,15 +150,20 @@ const faqs = [
           Isi formulir ringkas berikut untuk langsung terhubung ke WhatsApp desainer kami dengan data kebutuhan ruangan yang rapi.
         </p>
 
-        <form id="contact-consult-form" class="consult-form">
+        <form
+          id="contact-consult-form"
+          class="consult-form"
+          toolname="kirimKonsultasiInteriorBatam"
+          tooldescription="Kirim permintaan konsultasi interior ke Interior Batam: isi nama, wilayah, tipe properti, layanan, dan catatan kebutuhan agar desainer menghubungi via WhatsApp."
+        >
           <div class="form-row">
             <div class="form-group">
               <label for="f-nama">Nama Lengkap *</label>
-              <input type="text" id="f-nama" name="nama" placeholder="Contoh: Pak Hendra / Ibu Linda" required />
+              <input type="text" id="f-nama" name="nama" placeholder="Contoh: Pak Hendra / Ibu Linda" required toolparamdescription="Nama lengkap pemohon yang akan dihubungi desainer." />
             </div>
             <div class="form-group">
               <label for="f-lokasi">Wilayah di Batam *</label>
-              <select id="f-lokasi" name="lokasi" required>
+              <select id="f-lokasi" name="lokasi" required toolparamdescription="Wilayah pemohon di Batam atau Kepri, dipilih dari daftar area layanan.">
                 <option value="" disabled selected>Pilih Wilayah...</option>
                 {SITE.serviceAreas.map((area) => (
                   <option value={area}>{area}</option>
@@ -170,7 +176,7 @@ const faqs = [
           <div class="form-row">
             <div class="form-group">
               <label for="f-properti">Tipe Properti</label>
-              <select id="f-properti" name="properti">
+              <select id="f-properti" name="properti" toolparamdescription="Tipe properti yang akan ditata interior, misalnya rumah tinggal, apartemen, ruko, atau kafe.">
                 <option value="Rumah Tinggal">Rumah Tinggal / Subsidi</option>
                 <option value="Apartemen (Studio/2BR)">Apartemen (Studio / 2BR)</option>
                 <option value="Ruko / Kantor">Ruko / Kantor</option>
@@ -180,7 +186,7 @@ const faqs = [
             </div>
             <div class="form-group">
               <label for="f-layanan">Layanan yang Dibutuhkan</label>
-              <select id="f-layanan" name="layanan">
+              <select id="f-layanan" name="layanan" toolparamdescription="Layanan interior yang diminta, misalnya kitchen set, wardrobe, custom furniture, full interior, atau renovasi.">
                 <option value="Kitchen Set Dapur">Kitchen Set Dapur</option>
                 <option value="Kamar Tidur & Lemari Wardrobe">Kamar Tidur &amp; Wardrobe</option>
                 <option value="Custom Furniture Ruang Tamu">Custom Furniture Ruang Tamu</option>
@@ -192,7 +198,7 @@ const faqs = [
 
           <div class="form-group">
             <label for="f-pesan">Deskripsi / Catatan Tambahan</label>
-            <textarea id="f-pesan" name="pesan" rows="3" placeholder="Contoh: Ukuran dapur kira-kira 2.5 x 2 meter, ingin konsep minimalis modern dengan warna putih dan aksen kayu."></textarea>
+            <textarea id="f-pesan" name="pesan" rows="3" toolparamdescription="Catatan tambahan soal ruangan: ukuran, konsep, warna, atau aksen yang diinginkan." placeholder="Contoh: Ukuran dapur kira-kira 2.5 x 2 meter, ingin konsep minimalis modern dengan warna putih dan aksen kayu."></textarea>
           </div>
 
            <button type="submit" class="wa-submit-btn">
@@ -215,7 +221,7 @@ const faqs = [
             <span class="addr-tag">Workshop Produksi</span>
              <span class="addr-star"><span class="material-icons">star</span> Pusat Fabrikasi</span>
           </div>
-          <h4>Komplek Ruko Valley Park</h4>
+          <h3>Komplek Ruko Valley Park</h3>
           <p>
             {SITE.workshopAddress.streetAddress},<br />
             {SITE.workshopAddress.addressLocality}, Kepri {SITE.workshopAddress.postalCode}
@@ -231,7 +237,7 @@ const faqs = [
           <div class="addr-header">
             <span class="addr-tag" style="background:#f1f5f9; color:#334155;">Kantor Operasional</span>
           </div>
-          <h4>Ruko Mega Legenda 2</h4>
+          <h3>Ruko Mega Legenda 2</h3>
           <p>
             {SITE.officeAddress.streetAddress},<br />
             {SITE.officeAddress.addressLocality}, Kepri {SITE.officeAddress.postalCode}
@@ -317,6 +323,16 @@ const faqs = [
 
         const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
         window.open(waUrl, '_blank');
+
+        // WebMCP: bila submit dipicu agen, kembalikan hasil terstruktur.
+        if (e.agentInvoked && typeof e.respondWith === 'function') {
+          e.respondWith(
+            Promise.resolve({
+              status: 'ok',
+              pesan: 'Permintaan konsultasi interior sudah disiapkan dan dibuka di WhatsApp.',
+            })
+          );
+        }
       });
     }
   </script>
