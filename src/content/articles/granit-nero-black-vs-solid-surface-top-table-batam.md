@@ -110,3 +110,25 @@ Keempat, sambungan tidak diberi sealant yang sesuai. Air yang masuk ke sambungan
 Granit dan solid surface sama-sama bisa memberi hasil bagus. Yang membedakan adalah kesesuaian dengan cara pakai dan kesabaran dalam pemasangan.
 
 Kalau Anda sedang merencanakan top table untuk kitchen set di Batam dan ingin membandingkan material secara langsung, tim Interior Batam bisa menunjukkan contoh dan menghitung kebutuhan sesuai ukuran dapur Anda. Kami memproduksi kabinet di workshop sendiri di Valley Park Batam Center, sehingga ukuran top table dan kabinet bisa dipastikan cocok. Hubungi WhatsApp 0813-7370-3639 untuk konsultasi dan survei gratis.
+
+## Pertanyaan yang Sering Diajukan Seputar Granit Nero Black vs Solid Surface untuk Top Table
+
+### Mana yang lebih tahan panas untuk top table dapur?
+
+Granit Nero Black jauh lebih tahan panas karena merupakan batuan alam, sehingga aman dipasang di sekitar kompor tanam selama jarak ke tepi kabinet mencukupi. Solid surface lebih sensitif dan perlu alas tambahan saat diletakkan wajan panas.
+
+### Bagaimana dengan noda dan goresan?
+
+Granit yang dipoles punya pori kecil dan warna gelap yang menyamarkan noda, tetapi minyak yang dibiarkan lama tetap bisa meresap. Solid surface lebih mudah menyerap warna kuat seperti kunyit atau saus tomat, namun goresan halus dan nodanya bisa dipoles ulang di lokasi.
+
+### Apa kelebihan solid surface pada sambungan dan tampilan?
+
+Sambungan antar lembar solid surface bisa dilebur sehingga permukaannya tampak menerus, cocok untuk dapur minimalis dengan kabinet tanpa gagang. Sambungan granit hampir selalu terlihat garis pada sudut tertentu walaupun dikerjakan rapi.
+
+### Apakah kabinet yang dirancang untuk solid surface bisa langsung dipasang granit?
+
+Belum tentu. Granit jauh lebih berat dan perbedaan beratnya bisa puluhan kilogram untuk top table tiga meter, sehingga rangka kabinet dan titik dukungnya perlu diperkuat, terutama pada bentang panjang tanpa penopang tengah.
+
+### Material mana yang lebih cocok untuk properti sewa di Batam?
+
+Solid surface sering lebih praktis untuk apartemen sewa karena ringan dan mudah diperbaiki. Untuk rumah tinggal jangka panjang, granit memberi daya tahan lebih, dengan catatan perawatan memakai pembersih yang tidak asam kuat.

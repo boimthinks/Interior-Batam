@@ -117,3 +117,25 @@ Untuk rumah yang baru serah terima kunci, ukur dulu ketinggian plafon dan posisi
 Tim kami memproduksi kabinet di workshop Valley Park Batam Center, lalu memasang di lokasi. Desain tiga dimensi dan RAB diberikan sebelum produksi, termasuk posisi hood dan jalur gas.
 
 Hubungi Interior Batam melalui WhatsApp +62 813-7370-3639 untuk konsultasi exhaust hood dan gas tanam dapur. Tim kami akan mengukur ruang, menghitung kapasitas hisap, dan memeriksa jalur buangan sebelum pekerjaan dimulai.
+
+## Pertanyaan yang Sering Diajukan Seputar Pasang Exhaust Hood dan Gas Tanam Dapur di Batam
+
+### Bagaimana cara menghitung kapasitas exhaust hood?
+
+Hitung volume dapur lalu kalikan enam sampai sepuluh kali pergantian udara per jam. Dapur 2,5 x 3 meter dengan plafon 2,8 meter bervolume sekitar 21 meter kubik sehingga kebutuhan minimalnya sekitar 210 meter kubik per jam, lalu tambahkan 20 sampai 30 persen bila jalur ducting panjang dan banyak belokan.
+
+### Berapa tinggi pemasangan hood di atas kompor?
+
+Sekitar 65 sampai 75 sentimeter untuk kompor gas, dan 60 sampai 65 sentimeter untuk kompor listrik atau induksi. Hood yang terlalu dekat cepat panas, sedangkan yang terlalu jauh melemahkan hisapan.
+
+### Kenapa ducting harus dilengkapi katup anti balik dan kisi anti serangga?
+
+Supaya angin, asap, dan hujan deras di Batam tidak masuk lewat lubang buangan saat hood dimatikan. Kisi juga mencegah serangga bersarang, dan setiap sambungan perlu sealant agar air tidak merembes ke kabinet.
+
+### Di mana tabung gas LPG sebaiknya diletakkan?
+
+Di kabinet khusus dengan lubang ventilasi di bagian bawah karena gas LPG lebih berat dari udara dan mengendap. Jangan menaruh tabung di kabinet bawah sink, dan jauhkan dari stopkontak, adaptor, atau peralatan listrik lain.
+
+### Seberapa sering filter dan ducting perlu dirawat?
+
+Filter logam dibersihkan setiap satu sampai dua bulan tergantung intensitas memasak, filter karbon diganti setiap tiga sampai enam bulan, dan jalur ducting diperiksa setahun sekali.
