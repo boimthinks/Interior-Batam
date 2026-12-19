@@ -11,7 +11,7 @@ heroImage: /images/blog/interior-kamar-tidur_poco.webp
 pillar: kamar-tidur
 author: Muhammad Zazuli
 pubDate: 2026-10-23
-updatedDate: 2026-10-23
+updatedDate: 2026-12-20
 draft: false
 ---
 
@@ -88,7 +88,7 @@ Sebelum pekerjaan produksi dimulai, tim desainer kami membuatkan simulasi visual
 
 Selain interior kamar tidur, kami juga melayani pembuatan [kitchen set Batam](/layanan/kitchen-set-batam/) serta penataan ruang keluarga yang selaras dengan tema hunian Anda.
 
-## Hal Sering Ditanyakan Mengenai Interior Kamar Tidur di Batam
+## Pertanyaan yang Sering Ditanyakan Mengenai Interior Kamar Tidur di Batam
 
 Berikut adalah beberapa pertanyaan yang kerap diajukan pemilik hunian sebelum memulai renovasi kamar tidur utama.
 

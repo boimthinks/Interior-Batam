@@ -11,7 +11,7 @@ heroImage: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVpKJxZcOB
 pillar: kitchen-set
 author: Muhammad Zazuli
 pubDate: 2026-09-13
-updatedDate: 2026-09-13
+updatedDate: 2026-12-20
 draft: false
 ---
 
@@ -107,4 +107,32 @@ Sebelum menyetujui penawaran harga dari vendor, pastikan Anda memeriksa lima kri
 4. **Periksa Rincian Pemotongan Sudut:** Bila dapur Anda berbentuk huruf L atau U, periksa lembar penawaran harga untuk memastikan bidang sudut pertemuan tidak dihitung dua kali oleh aplikator.
 5. **Kunjungi Workshop Produksi:** Pastikan penyedia jasa memiliki lokasi workshop fabrikasi fisik yang jelas di Batam, bukan makelar lepas. Kunjungan ke bengkel memastikan ketersediaan suku cadang dan mempermudah klaim garansi di kemudian hari.
 
-Dapur adalah jantung aktivitas rumah tangga yang digunakan setiap hari. Memilih kitchen set aluminium merupakan langkah bijak untuk mengakhiri drama lemari keropos, bau apek, dan serangan rayap. Tim perancang Interior Batam kami siap membantu membuat visualisasi 3D, menyusun RAB transparan per meter lari, dan melakukan pengukuran survey lokasi gratis ke hunian Anda di seluruh wilayah Batam. Kunjungi workshop kami di Komplek Ruko Valley Park Blok A No. 01, Batam Center atau hubungi kami langsung via WhatsApp di **+62 813-7370-3639**.
+Dapur adalah jantung aktivitas rumah tangga yang digunakan setiap hari. Memilih kitchen set aluminium merupakan langkah bijak untuk mengakhiri drama lemari keropos, bau apek, dan serangan rayap.
+
+## Pertanyaan yang Sering Diajukan Seputar Biaya Kitchen Set Aluminium
+
+### Bagaimana cara menghitung biaya kitchen set aluminium per meter lari?
+
+Sistem meter lari mengukur panjang bentang kabinet mendatar tanpa mengalikan tinggi atau lebar, selama ukuran masih dalam batas ergonomis standar. Untuk dapur lurus 3 meter, simulasi kami: kabinet bawah 3 m x Rp2.400.000 = Rp7.200.000, kabinet atas standar 3 m x Rp2.200.000 = Rp6.600.000, dan meja granit 3 m x Rp1.300.000 = Rp3.900.000, sehingga total Rp17.700.000 sudah termasuk perakitan karkas, instalasi, dan aksesoris rak piring standar di luar kompor tanam dan cooker hood.
+
+### Berapa tarif tiap komponen kitchen set aluminium di Batam?
+
+Kabinet bawah rangka hollow powder coating dengan panel ACP 3 mm Rp2.200.000 sampai Rp2.800.000 per m¹, kabinet atas standar Rp2.000.000 sampai Rp2.500.000 per m¹, kabinet atas full plafon Rp2.600.000 sampai Rp3.300.000 per m¹, top table granit alam Rp1.200.000 sampai Rp1.800.000 per m¹, backsplash ACP atau cermin bronze Rp650.000 sampai Rp1.100.000 per m¹, dan upgrade hardware SUS 304 Rp450.000 sampai Rp800.000 per paket.
+
+### Spesifikasi material apa yang wajib dicek sebelum memesan?
+
+Rangka hollow aluminium harus memiliki ketebalan dinding 1,0 sampai 1,2 mm, bukan hollow tipis 0,6 mm yang mudah penyok. Panel ACP minimal 3 mm dari merek yang jelas seperti Alustar, Marks, atau Seven, dan seluruh engsel serta rel laci memakai stainless steel SUS 304. Finishing powder coating atau motif urat kayu menambah biaya sekitar 15 sampai 25 persen.
+
+### Bagaimana hitungan sudut mati pada dapur bentuk L atau U?
+
+Pada dapur L, pertemuan dua baris kabinet menyisakan area sudut mati 60 x 60 cm. Area temu ini harus dipotong satu kali dan tidak boleh dihitung ganda dalam penawaran. Periksa rincian penawaran Anda untuk memastikan bidang sudut tidak ditagihkan dua kali.
+
+### Apa saja detail teknis yang menentukan keawetan kitchen set aluminium?
+
+Modul bawah wastafel diberi palang penyangga ganda (cross-bracing) hollow aluminium, panel ACP di sekitar kompor tanam dilapisi insulasi peredam panas, dan jalur pembuangan memakai sistem P-trap tertutup agar bau got tidak naik. Sambungan bibir meja granit dan dinding ditutup silikon neutral cure antibakteri.
+
+### Apakah ada survey dan visualisasi sebelum produksi?
+
+Ya. Tim Interior Batam menyediakan visualisasi 3D, penyusunan RAB transparan per meter lari, dan survei pengukuran gratis ke hunian di seluruh wilayah Batam. Workshop fisik kami berada di Komplek Ruko Valley Park Blok A No. 01, Batam Center, dan dapat dihubungi melalui WhatsApp +62 813-7370-3639.
+
+Tim perancang Interior Batam kami siap membantu membuat visualisasi 3D, menyusun RAB transparan per meter lari, dan melakukan pengukuran survey lokasi gratis ke hunian Anda di seluruh wilayah Batam. Kunjungi workshop kami di Komplek Ruko Valley Park Blok A No. 01, Batam Center atau hubungi kami langsung via WhatsApp di **+62 813-7370-3639**.

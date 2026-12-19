@@ -11,7 +11,7 @@ heroImage: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgej0nqcHm-
 pillar: apartemen
 author: Muhammad Zazuli
 pubDate: 2026-09-15
-updatedDate: 2026-09-15
+updatedDate: 2026-12-20
 draft: false
 ---
 
@@ -129,6 +129,32 @@ Berikut daftar poin verifikasi yang akan diuji oleh Chief Engineering gedung:
 4. **Pemeriksaan Buka Tutup Manhole:** Pintu kontrol harus dapat dibuka tutup dengan mulus tanpa macet atau merusak cat di sekelilingnya.
 
 Begitu seluruh poin pada lembar checklist tercentang hijau, Berita Acara Serah Terima (BAST Fit Out) akan ditandatangani bersama. Dokumen ini menjadi syarat mutlak ke bagian keuangan manajemen Formosa Residence untuk mengembalikan saldo uang jaminan deposit renovasi Anda utuh seratus persen.
+
+## Pertanyaan yang Sering Diajukan Seputar Modifikasi Plafon dan Sensor Kebakaran
+
+### Sensor kebakaran apa saja yang terpasang di unit apartemen?
+
+Ada tiga komponen utama. Pertama, sensor asap optik (photoelectric) di ruang duduk dan kamar tidur yang terhubung ke addressable system menuju panel MCFA gedung. Kedua, sensor panas (rate of rise/fixed temperature) di area dapur yang membaca lonjakan suhu di atas 57 derajat Celcius. Ketiga, kepala sprinkler bertekanan air aktif dengan tabung kaca yang pecah pada suhu sekitar 68 derajat Celcius.
+
+### Berapa batas penurunan plafon dan jarak bebas sensor?
+
+Tinggi awal plafon unit Formosa Residence berkisar 2,80 sampai 3,00 meter, dengan batas aman penurunan plafon gypsum 15 sampai 25 cm dan tinggi bersih minimal 2,40 sampai 2,60 meter. Sensor wajib memiliki jarak bebas minimal 30 sampai 50 cm dari bidang vertikal seperti tepi drop ceiling, kisi partisi, kap lampu, atau lemari atas. Kepala sprinkler harus berada 2,5 sampai 7,5 cm di bawah permukaan gypsum baru agar semprotan 360 derajat tidak terhalang.
+
+### Kenapa pintu kontrol atau manhole plafon wajib dibuat?
+
+Manhole berukuran minimal 40 x 40 cm atau 60 x 60 cm dengan bingkai aluminium dibutuhkan teknisi gedung untuk mengakses katup pengatur sprinkler, kotak percabangan kabel, dan saringan unit pendingin tanpa merusak gypsum. Ketiadaan manhole menjadi alasan umum penolakan serah terima oleh tim engineering gedung.
+
+### Bagaimana prosedur memindahkan titik sensor kebakaran dengan aman?
+
+Kontraktor wajib mengajukan izin kerja khusus MEP (alteration permit) dengan gambar denah titik lama dan baru. Penyambungan memakai flexible metal conduit, kabel tahan api (FRC) konduktor tembaga minimal 1,5 mm, dan metal junction box tertutup rapat. Sebelum kabel dipotong, petugas engineering melakukan bypass zona sementara agar alarm evakuasi gedung tidak berbunyi otomatis.
+
+### Bagaimana mencegah alarm palsu selama pengerjaan plafon?
+
+Debu potongan gypsum, amplas, dan cat duco bisa mengotori ruang optik sensor dan memicu alarm. Seluruh kepala sensor wajib ditutup dust cap khusus selama aktivitas berdebu, lalu penutup dilepas dan ruangan divakum saat jam kerja berakhir pukul 17.00. Kisi pintu utama dan ventilasi juga ditutup plastik barrier agar debu tidak menyebar ke koridor.
+
+### Apa saja yang diuji saat joint inspection pencairan deposit?
+
+Chief Engineering gedung menguji sensor dengan smoke tester aerosol untuk memastikan alarm menyala dan nomor unit terbaca di panel kontrol, memeriksa kelurusan plat sprinkler terhadap gypsum, kerapian base plate dan seal akrilik, serta kelancaran buka tutup manhole. Bila semua poin lolos, BAST Fit Out ditandatangani dan deposit renovasi dikembalikan utuh.
 
 ## Kesimpulan dan Rekomendasi
 

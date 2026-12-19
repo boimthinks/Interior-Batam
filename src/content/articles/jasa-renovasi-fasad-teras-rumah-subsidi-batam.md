@@ -12,6 +12,7 @@ heroImage: /images/blog/jasa-renovasi-fasad-teras-rumah-subsidi-batam-sesudah_po
 pillar: rumah-subsidi
 author: Muhammad Zazuli
 pubDate: 2026-11-05
+updatedDate: 2026-12-20
 draft: false
 ---
 
@@ -96,6 +97,32 @@ Menyerahkan pekerjaan eksterior rumah kepada Interior Batam memberikan banyak ke
 * Tim tukang las dan tukang sipil berpengalaman dengan peralatan kerja modern dan standar keselamatan kerja rapi.
 * Proses perakitan rangka besi di workshop sendiri sehingga lingkungan perumahan Anda tetap bersih dari debu potongan besi dan percikan api las.
 * Garansi resmi perbaikan jika terjadi kebocoran atap atau rembesan air pasca serah terima pekerjaan.
+
+## Pertanyaan yang Sering Diajukan Seputar Renovasi Fasad dan Teras Rumah Subsidi
+
+### Material rangka apa yang tahan iklim pesisir Batam?
+
+Interior Batam memakai besi hollow galvanis dengan ketebalan dinding minimal 1,4 mm, dan rangka bentangan utama memakai hollow 40x80 mm dipadukan tiang kolom penyangga. Sebelum perakitan akhir, permukaan besi dibersihkan dari minyak pabrik, dilapisi cat dasar zink kromat penangkal karosi garam, lalu cat finishing epoxy. Kami menolak hollow tipis 0,8 mm yang cepat bolong termakan karat.
+
+### Pilihan atap apa yang sejuk dan tidak berisik saat hujan?
+
+Pilihan pertama adalah atap polikarbonat solid Solarflat tebal 3 mm dengan lapisan anti ultraviolet ganda yang meneruskan cahaya hingga 80 persen tanpa panas terik. Pilihan kedua adalah genteng metal spandek pasir dengan lapisan insulasi aluminium foil di bawahnya; butiran pasir memecah tetesan air sehingga suara hujan tidak berisik.
+
+### Bagaimana mengatasi rembes air di dinding bersama tetangga?
+
+Plesteran trasram kedap air memakai campuran pasir ayak halus dan semen bermutu tinggi. Sambungan sudut pertemuan kanopi dan dinding tetangga ditutup flashing plat aluminium tekuk, lalu diseal dengan lem silikon struktural anti jamur dan waterproofing cementitious fleksibel dua lapis. Air hujan dialirkan lewat talang PVC tertutup dengan kemiringan pipa buangan minimal 2 persen menuju parit drainase.
+
+### Bagaimana konstruksi lantai carport agar tidak amblas?
+
+Tanah dasar dipadatkan, ditebari batu split, dan diperkuat anyaman besi wiremesh, lalu dicor rabat beton ketebalan minimal 8 cm dengan adukan semen bermutu. Finishing bisa berupa cor sikat motif batu alam yang anti selip, plester acian ekspos, atau keramik eksterior bertekstur kasar yang aman dilintasi saat basah.
+
+### Berapa estimasi biaya renovasi fasad dan teras rumah subsidi di Batam?
+
+Untuk dimensi 3 x 4 meter sampai 3 x 5 meter, kanopi carport Rp4.800.000 sampai Rp6.500.000, pengecoran lantai carport Rp2.800.000 sampai Rp3.800.000, plesteran trasram dan waterproofing Rp1.500.000 sampai Rp2.200.000, serta talang dan pipa drainase Rp750.000 sampai Rp1.200.000. Total paket terima beres Rp9.850.000 sampai Rp13.700.000.
+
+### Apakah renovasi fasad rumah subsidi KPR FLPP boleh dilakukan?
+
+Boleh selama tidak merusak atau mengubah struktur pilar dinding induk dan tetap mematuhi Garis Sempadan Bangunan sesuai regulasi tata kota BP Batam. Tiang kanopi dan talang tidak boleh melampaui batas patok kavling atau menjorok ke bahu jalan. Tim kami membantu mengarahkan desain agar aman dari sanksi pengelola maupun teguran perbankan.
 
 ## Cara Pemesanan dan Konsultasi Renovasi Rumah Subsidi
 

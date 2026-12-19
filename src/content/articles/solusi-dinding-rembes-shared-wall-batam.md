@@ -11,6 +11,7 @@ heroImage: /images/blog/solusi-dinding-rembes-shared-wall-batam_poco.webp
 pillar: rumah-subsidi
 author: Muhammad Zazuli
 pubDate: 2026-11-11
+updatedDate: 2026-12-20
 draft: false
 ---
 
@@ -138,6 +139,32 @@ Interior Batam menangani perbaikan dinding rembes sekaligus pekerjaan finishing 
 Pekerjaan dikerjakan oleh tukang yang kami kenal dan latih sendiri, bukan tenaga lepas yang berganti tiap hari. Seluruh kebutuhan panel dan furniture dibuat di workshop kami di Komplek Ruko Valley Park, Blok A No.01, Batam Center, sehingga ukuran dinding yang sudah diperbaiki bisa langsung dipakai sebagai acuan pembuatan lemari tanpa pengukuran ulang.
 
 Setiap kontrak menyertakan rincian pekerjaan, jadwal serah terima, dan ketentuan garansi. Debu dikendalikan selama pembongkaran, dan puing diangkut keluar kavling pada hari yang sama.
+
+## Pertanyaan yang Sering Diajukan Seputar Dinding Rembes Shared Wall
+
+### Kenapa dinding shared wall rumah subsidi mudah rembes?
+
+Dinding batas antar unit umumnya hanya satu lajur batako atau bata ringan tanpa rongga udara dan tanpa lapisan kedap air di tengahnya. Plesteran luar hanya mengandalkan acian tipis dan cat biasa, sehingga retak rambut akibat siklus panas hujan membuka jalan air. Di kawasan bekas tambang bauksit seperti Batu Aji, uap air tanah juga naik lewat kapiler hingga ketinggian 30 sampai 50 cm dari lantai.
+
+### Tanda apa saja yang menunjukkan dinding rembes, bukan sekadar cat rusak?
+
+Noda kuning atau cokelat membentuk peta, cat menggelembung dan mengelupas selebar telapak tangan, plesteran terasa lembap walau tidak hujan berhari-hari, kristal putih menumpuk di permukaan dinding atau lantai dekat sudut, bau apek bertahan meski jendela dibuka, dan jamur hitam muncul berulang di titik yang sama. Bila dua gejala atau lebih muncul, mengecat ulang hanya menunda masalah.
+
+### Apakah sisi dinding tetangga ikut dibongkar?
+
+Tidak. Semua perbaikan dilakukan dari sisi rumah pemilik proyek. Plesteran yang menggelembung dibongkar minimal 20 cm melewati batas area basah dari sisi dalam, sisi tetangga tidak disentuh sama sekali. Kami menyarankan pemberitahuan singkat ke tetangga sebelah agar tidak ada salah paham saat tukang mulai bekerja.
+
+### Bagaimana urutan metode perbaikannya?
+
+Bongkar plesteran hingga bata asli, keringkan dan cek kadar air dengan moisture meter, lalu tutup pori dengan waterproofing cementitious dua komponen sebanyak dua sampai tiga lapis arah silang. Bagian bawah dinding hingga 50 cm memakai plesteran trasram perbandingan semen dan pasir 1:2, lalu aci halus dan finishing cat anti jamur atau panel HPL. Permukaan dengan kadar air di atas 18 persen belum boleh dilapisi.
+
+### Berapa estimasi biaya perbaikan dinding rembes shared wall?
+
+Untuk bidang lebar 2 sampai 3 meter setinggi plafon, bongkar plester dan buang puing Rp700.000 sampai Rp1.200.000, waterproofing cementitious Rp1.400.000 sampai Rp2.300.000, plesteran dan acian ulang Rp1.800.000 sampai Rp2.800.000, serta cat anti jamur Rp900.000 sampai Rp1.500.000. Paket tanpa panel HPL umumnya Rp5.000.000 sampai Rp7.500.000 per bidang, sudah termasuk upah, material, pembersihan puing, dan garansi kebocoran.
+
+### Kesalahan apa yang membuat perbaikan hanya bertahan sebentar?
+
+Memberi coating pada dinding yang masih lembap, menambal retak dengan dempul saja, menambah plester baru tanpa membongkar bagian yang lapuk, menutup dinding dengan panel kayu tanpa lapisan kedap, dan mengabaikan sumber air lain seperti talang bocor atau saluran AC yang menetes di atas dinding.
 
 ## Konsultasi dan Survei Dinding Gratis
 
