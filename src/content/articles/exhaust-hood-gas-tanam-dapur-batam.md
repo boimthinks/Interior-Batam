@@ -10,9 +10,9 @@ keywords:
 heroImage: /images/blog/exhaust-hood-gas-tanam-dapur-batam.webp
 pillar: kitchen-set
 author: Muhammad Zazuli
-pubDate: 2026-12-19
-updatedDate: 2026-12-19
-draft: true
+pubDate: 2026-12-20
+updatedDate: 2026-12-20
+draft: false
 ---
 
 Dapur baru selesai dipasang, kompor tanam sudah menyala, tetapi asap tetap mengepul ke ruang tamu. Kaca kabinet atas terasa hangat, dan lapisan HPL di dekat kompor mulai menguning setelah beberapa bulan. Pemilik rumah biasanya menyalahkan kompor atau minyak goreng, padahal masalahnya ada pada jalur asap yang tidak pernah direncanakan.
