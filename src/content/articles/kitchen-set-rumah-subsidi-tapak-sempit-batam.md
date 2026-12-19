@@ -1,6 +1,6 @@
 ---
 title: "Solusi Kitchen Set Rumah Subsidi Tapak Sempit di Batam"
-description: "Jasa kitchen set rumah subsidi tapak sempit di Batam. Dapur tipe 36 yang pengap dikerjakan presisi dengan material tahan lembap dan rayap. Survey gratis via WhatsApp."
+description: "Jasa kitchen set rumah subsidi tapak sempit di Batam. Dapur tipe 36 yang pengap dikerjakan presisi dengan material tahan lembap dan rayap. Survei gratis via WA."
 keywords:
   - kitchen set rumah subsidi sempit Batam
   - desain kitchen set tipe 36 Batam

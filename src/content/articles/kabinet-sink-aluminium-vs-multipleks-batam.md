@@ -1,5 +1,5 @@
 ---
-title: "Kabinet Bawah Sink Dapur: Aluminium ACP vs Multipleks HPL di Batam"
+title: "Kabinet Bawah Sink: Aluminium ACP vs Multipleks HPL Batam"
 description: "Kabinet Bawah Sink Dapur: Aluminium ACP vs Multipleks HPL di Batam — studi kasus & panduan praktis dari pengalaman lapangan tim interior Batam."
 keywords:
   - Kitchen Set Aluminium Batam

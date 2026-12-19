@@ -1,5 +1,5 @@
 ---
-title: "Konstruksi Dapur Semi-Terbuka Rumah Batam"
+title: "Konstruksi Dapur Semi-Terbuka Rumah Batam: Panduan Teknis"
 description: "Panduan teknis konstruksi dapur semi-terbuka rumah Batam. Solusi anti-tampias hujan pesisir, sirkulasi udara optimal, material tahan salinitas, dan RAB riil."
 keywords:
   - Dapur Semi Terbuka Batam

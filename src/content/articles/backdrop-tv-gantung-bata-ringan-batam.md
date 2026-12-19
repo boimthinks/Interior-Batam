@@ -1,5 +1,5 @@
 ---
-title: "Rekayasa Pemasangan Backdrop TV Gantung pada Dinding Bata Ringan Batam"
+title: "Pemasangan Backdrop TV Gantung di Dinding Bata Ringan Batam"
 description: "Panduan teknis pemasangan backdrop TV gantung pada dinding bata ringan AAC di Batam. Analisis angkur hebel, rangka hollow, dan mitigasi kelembapan pesisir."
 keywords:
   - Backdrop TV Batam

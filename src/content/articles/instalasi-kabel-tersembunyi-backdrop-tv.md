@@ -1,5 +1,5 @@
 ---
-title: "Panduan Instalasi Kabel Tersembunyi pada Backdrop TV Standar Teknis dan Solusi Anti-Kusut"
+title: "Instalasi Kabel Tersembunyi pada Backdrop TV Minimalis"
 description: "Panduan teknis instalasi kabel tersembunyi backdrop TV minimalis. Pemisahan jalur arus kuat dan lemah, pipa conduit PUIL, dan eliminasi kabel kusut."
 keywords:
   - Instalasi Kabel Backdrop TV

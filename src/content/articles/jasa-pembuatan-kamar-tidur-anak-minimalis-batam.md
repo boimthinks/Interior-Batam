@@ -1,6 +1,6 @@
 ---
 title: "Jasa Interior Kamar Tidur Anak Minimalis Custom di Batam"
-description: "Jasa interior kamar tidur anak minimalis custom di Batam. Furnitur aman, multipleks maritim anti rayap, dan desain hemat ruang. Hubungi kami untuk survey gratis!"
+description: "Jasa interior kamar tidur anak minimalis custom di Batam. Furnitur aman, multipleks maritim anti rayap, dan desain hemat ruang. Hubungi untuk survey gratis!"
 keywords:
   - Jasa Interior Kamar Tidur Anak Batam
   - Custom Furniture Kamar Anak Batam

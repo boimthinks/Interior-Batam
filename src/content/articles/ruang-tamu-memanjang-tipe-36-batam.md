@@ -1,5 +1,5 @@
 ---
-title: "Desain Interior Ruang Tamu Memanjang Rumah Batam Bebas Sempit"
+title: "Ruang Tamu Memanjang Rumah Tipe 36 Batam: Desain Interior"
 description: "Jasa desain interior ruang tamu memanjang rumah Batam. Solusi wall moulding putih, plafon PVC kayu LED, dan credenza lengkung presisi. Hubungi kami."
 keywords:
   - Desain Interior Ruang Tamu Memanjang Batam
