@@ -55,7 +55,7 @@ Format kolom mengikuti pembaca `status.py --antrean`.
 - [x] Jasa Renovasi Kamar Mandi Rumah Subsidi Batam Anti Rembes
 - [x] Jasa Pasang Exhaust Hood dan Gas Tanam Dapur di Batam
 
-## Batch Draft Desember 2026 (4 Artikel)
+## Batch Draft Desember 2026 (5 Artikel)
 
 | # | Judul | Pilar | File.md | Tanggal |
 |---|---|---|---|---|
@@ -63,3 +63,4 @@ Format kolom mengikuti pembaca `status.py --antrean`.
 | 18 | Isi Kontrak Kerja Kontraktor Interior Komersial di Batam | interior-kantor | isi-kontrak-kerja-kontraktor-interior-komersial-batam.md | 2026-12-21 |
 | 19 | Standar Inspeksi Kerataan Furnitur Custom di Batam | kitchen-set | standar-inspeksi-kerataan-furnitur-custom-batam.md | 2026-12-22 |
 | 20 | Granit Nero Black vs Solid Surface untuk Top Table Batam | kitchen-set | granit-nero-black-vs-solid-surface-top-table-batam.md | 2026-12-23 |
+| 21 | Renovasi Fasad Ruko Komersial di Sungai Panas Batam | interior-kantor | renovasi-fasad-ruko-komersial-sungai-panas-batam.md | 2026-12-24 |
