@@ -9,9 +9,9 @@ keywords:
 heroImage: /images/blog/penataan-beban-listrik-titik-ac-ruang-kerja-ruko-batam.webp
 pillar: interior-kantor
 author: Muhammad Zazuli
-pubDate: 2026-12-20
-updatedDate: 2026-12-20
-draft: true
+pubDate: 2026-12-23
+updatedDate: 2026-12-23
+draft: false
 ---
 
 Ruko yang baru diubah menjadi kantor sering mengalami hal yang sama. Pagi berjalan normal, tetapi begitu semua AC dinyalakan dan printer bekerja, pemutus arus turun. Komputer mati mendadak, dan pekerjaan yang belum disimpan hilang.
