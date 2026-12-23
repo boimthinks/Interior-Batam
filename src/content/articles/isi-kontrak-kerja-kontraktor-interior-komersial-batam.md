@@ -9,9 +9,9 @@ keywords:
 heroImage: /images/blog/isi-kontrak-kerja-kontraktor-interior-komersial-batam.webp
 pillar: interior-kantor
 author: Muhammad Zazuli
-pubDate: 2026-12-23
-updatedDate: 2026-12-23
-draft: false
+pubDate: 2026-12-21
+updatedDate: 2026-12-21
+draft: true
 ---
 
 Renovasi ruko untuk kantor atau kafe biasanya dimulai dari percakapan santai. Gambar desain dikirim lewat pesan, harga disepakati secara lisan, dan pekerjaan dimulai. Ketika ada perubahan di tengah jalan, tidak ada dokumen yang bisa dijadikan pegangan.
